@@ -1,0 +1,11 @@
+# Longest Consecutive Sequence
+- **Link:** [https://leetcode.com/submissions/detail/2226001595/](https://leetcode.com/submissions/detail/2226001595/)
+- **Platform:** LeetCode
+- **Difficulty:** Medium
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(N)
+- **Runtime:** 92 ms
+- **Memory:** 88.8 MB
+- **Topics:** Array, Hash Table, Union-Find, General DSA
