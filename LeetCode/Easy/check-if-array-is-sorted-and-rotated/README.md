@@ -1,0 +1,11 @@
+# Check if Array Is Sorted and Rotated
+- **Link:** [https://leetcode.com/submissions/detail/2223875709/](https://leetcode.com/submissions/detail/2223875709/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 11.3 MB
+- **Topics:** Array, Arrays, Sorting, Math
