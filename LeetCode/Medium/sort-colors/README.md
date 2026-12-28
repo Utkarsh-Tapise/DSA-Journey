@@ -4,8 +4,8 @@
 - **Difficulty:** Medium
 - **Language:** cpp
 - **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(n)
+- **Time Complexity:** O(n^2)
 - **Space Complexity:** O(1)
 - **Runtime:** 0 ms
-- **Memory:** 11.5 MB
+- **Memory:** 11.4 MB
 - **Topics:** Array, Two Pointers, Sorting, Quicksort, Bubble Sort, Arrays
