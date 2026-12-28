@@ -1,2 +1,116 @@
 # DSA-Journey
 My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
+
+
+<!---DSA-Hub Stats Start-->
+## Progress Overview
+
+| Platform | Solved | Easy | Medium | Hard |
+| --- | :---: | :---: | :---: | :---: |
+| [LeetCode](./LeetCode) | 25 | 16 | 9 | 0 |
+| [CodeChef](./CodeChef) | 31 | 23 | 8 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 15 | 7 | 8 | 0 |
+| [Code360](./Code360) | 1 | 1 | 0 | 0 |
+| **Total** | **72** | **47** | **25** | **0** |
+
+<!---DSA-Hub Stats End-->
+
+<!---LeetCode Problems Start-->
+## LeetCode
+
+| Problem | Difficulty | Language | Topics | Date |
+| --- | :---: | :---: | --- | :---: |
+| [Best Time to Buy and Sell Stock](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/best-time-to-buy-and-sell-stock) | Easy | C++ | Array, Dynamic Programming, Arrays | 2026-12-27 |
+| [Check if Array Is Sorted and Rotated](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/check-if-array-is-sorted-and-rotated) | Easy | C++ | Array, Arrays, Sorting | 2026-12-24 |
+| [Fibonacci Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/fibonacci-number) | Easy | C++ | Math, Dynamic Programming, Recursion | 2026-12-21 |
+| [Largest Odd Number in String](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/largest-odd-number-in-string) | Easy | C++ | Math, String, Greedy | 2026-12-25 |
+| [Longest Consecutive Sequence](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/longest-consecutive-sequence) | Medium | C++ | Array, Hash Table, Union-Find | 2026-12-27 |
+| [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/majority-element) | Easy | C++ | Array, Hash Table, Divide and Conquer | 2026-12-26 |
+| [Max Consecutive Ones](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/max-consecutive-ones) | Easy | C++ | Array, Arrays | 2026-12-24 |
+| [Maximum Subarray](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/maximum-subarray) | Medium | C++ | Array, Divide and Conquer, Dynamic Programming | 2026-12-26 |
+| [Missing Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/missing-number) | Easy | C++ | Array, Hash Table, Math | 2026-12-25 |
+| [Move Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/move-zeroes) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
+| [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/next-permutation) | Medium | C++ | Array, Two Pointers, Arrays | 2026-12-27 |
+| [Palindrome Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/palindrome-number) | Easy | C++ | Math, Strings | 2026-12-20 |
+| [Perfect Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/perfect-number) | Easy | C++ | Math, General DSA | 2026-10-22 |
+| [Rearrange Array Elements by Sign](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/rearrange-array-elements-by-sign) | Medium | C++ | Array, Two Pointers, Simulation | 2026-12-27 |
+| [Remove Duplicates from Sorted Array](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/remove-duplicates-from-sorted-array) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
+| [Replace Elements with Greatest Element on Right Side](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/replace-elements-with-greatest-element-on-right-side) | Easy | C++ | Array, General DSA | 2026-12-27 |
+| [Reverse Integer](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/reverse-integer) | Medium | C++ | Math, General DSA | 2026-10-22 |
+| [Reverse String](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/reverse-string) | Easy | C++ | Two Pointers, String, Strings | 2026-12-21 |
+| [Rotate Array](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/rotate-array) | Medium | C++ | Array, Math, Two Pointers | 2026-12-24 |
+| [Rotate Image](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/rotate-image) | Medium | C++ | General DSA | 2026-12-28 |
+| [Set Matrix Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/set-matrix-zeroes) | Medium | C++ | Arrays | 2026-12-28 |
+| [Single Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/single-number) | Easy | C++ | Array, Bit Manipulation, Arrays | 2026-12-25 |
+| [Sort Colors](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/sort-colors) | Medium | C++ | Array, Two Pointers, Sorting | 2026-12-26 |
+| [Two Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/two-sum) | Easy | C++ | Array, Hash Table, Arrays | 2026-12-26 |
+| [Valid Palindrome](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/valid-palindrome) | Easy | C++ | Two Pointers, String, Strings | 2026-12-21 |
+<!---LeetCode Problems End-->
+
+<!---CodeChef Problems Start-->
+## CodeChef
+
+| Problem | Difficulty | Language | Topics | Date |
+| --- | :---: | :---: | --- | :---: |
+| [Blue and Black Pens](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/blueblack) | Easy | C++ | cakewalk, raysh07_adm, start260 | 2026-10-15 |
+| [Buying Eggs](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/eggbuy) | Easy | C++ | nishank_adm, start255, General DSA | 2026-09-12 |
+| [Chef and Dolls](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/missp) | Medium | C++ | Frequency Arrays, Divisibility, Data Structures | 2026-09-29 |
+| [Chef in his Office](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/office) | Easy | C++ | Basic Programming Concepts, Basic Math, Mathematics | 2026-10-15 |
+| [Devu and friendship testing](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/cfrtest) | Medium | C++ | General DSA | 2026-09-29 |
+| [Dominant Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/dominant2) | Medium | C++ | Frequency Arrays, Data Structures, Arrays | 2026-10-01 |
+| [Draw Match](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/goals) | Easy | C++ | Basic Programming Concepts, General DSA | 2026-10-28 |
+| [Echo](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/echoecho) | Easy | C++ | binary-search, cakewalk, nishank_adm | 2026-09-23 |
+| [Equal Elements](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/equalele) | Medium | C++ | Frequency Arrays, Data Structures, Arrays | 2026-10-01 |
+| [Exams](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/examchef) | Easy | C++ | notsoloud, start111, General DSA | 2026-10-15 |
+| [Greater Average](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/avgproblem) | Easy | C++ | Basic Math, Mathematics, General DSA | 2026-10-15 |
+| [IOI Gold](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/ioi7) | Easy | C++ | cakewalk, raysh07_adm, start252 | 2026-08-19 |
+| [IPL Ticket Rush](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/ipltrsh) | Easy | C++ | Basic Math, Mathematics, General DSA | 2026-10-15 |
+| [Janmansh and Assignments](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/jassignments) | Easy | C++ | Arithmetic, Mathematics, Basic Math | 2026-10-15 |
+| [Maximum Dance Partners](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/madner) | Medium | C++ | Greedy, Algorithms, General DSA | 2026-09-24 |
+| [Maximum Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/maxsum77) | Easy | C++ | raysh07_adm, start254, General DSA | 2026-09-08 |
+| [Mirror Swap](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/mrswap) | Easy | C++ | cakewalk, raysh07_adm, start252 | 2026-08-20 |
+| [Missing Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/missingnum7) | Easy | C++ | raysh07_adm, start254, Arrays | 2026-09-07 |
+| [Next Level](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/nlvel) | Easy | C++ | major_oasis_27, General DSA | 2026-10-05 |
+| [Odd Even](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/oddeven7) | Easy | C++ | cakewalk, raysh07_adm, start252 | 2026-08-20 |
+| [Parity](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/par2) | Easy | C++ | Basic Math, Mathematics, General DSA | 2026-10-15 |
+| [Pigeon Attack](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/pgnatk) | Easy | C++ | cakewalk, nishank_adm, start257 | 2026-09-23 |
+| [Pyramid of Bricks](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/bsex02) | Medium | C++ | Arrays, Binary Search, Data Structures | 2026-10-05 |
+| [Quantum Chips](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/quachs) | Easy | C++ | major_oasis_27, General DSA | 2026-09-24 |
+| [Reach Weight](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/reachwt) | Easy | C++ | raysh07_adm, start254, General DSA | 2026-09-07 |
+| [Repeating Pairs](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/rpps) | Medium | C++ | General DSA | 2026-09-29 |
+| [Sandwiches](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/sandwich7) | Easy | C++ | raysh07_adm, start258, General DSA | 2026-10-06 |
+| [Skip One Day](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/skod) | Easy | C++ | Loops, Simple Algos, Basic Programming Concepts | 2026-10-05 |
+| [Skip one](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/skipone) | Medium | C++ | raysh07_adm, simple, start252 | 2026-08-20 |
+| [Subscriptions](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/subscribe) | Easy | C++ | Basic Math, Implementation, Mathematics | 2026-10-15 |
+| [Unequal Shuffle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/unqshf) | Easy | C++ | nishank_adm, start255, General DSA | 2026-09-12 |
+<!---CodeChef Problems End-->
+
+<!---GeeksforGeeks Problems Start-->
+## GeeksforGeeks
+
+| Problem | Difficulty | Language | Topics | Date |
+| --- | :---: | :---: | --- | :---: |
+| [All Pairs with Sum from 2 Arrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-all-pairs-whose-sum-is-x5808) | Easy | C++ | Sorting, Hash Map | 2026-12-26 |
+| [Alternate Positive Negative](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/array-of-alternate-ve-and-ve-nos1401) | Easy | C++ | Arrays | 2026-12-27 |
+| [Array Leaders](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/leaders-in-an-array-1587115620) | Easy | C++ | Arrays | 2026-12-27 |
+| [Binary Search](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/who-will-win-1587115621) | Easy | C++ | General DSA | 2026-12-25 |
+| [Kadane's Algorithm](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/kadanes-algorithm-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
+| [Longest Consecutive Subsequence](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-consecutive-subsequence2449) | Medium | C++ | General DSA | 2026-12-27 |
+| [Longest Subarray with Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-sub-array-with-sum-k0809) | Medium | C++ | Arrays, Hash Map | 2026-12-26 |
+| [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/majority-element-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
+| [Max Sum of 2 Smallest Across Subarrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/max-sum-in-sub-arrays0824) | Medium | C++ | General DSA | 2026-12-27 |
+| [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/next-permutation5226) | Medium | C++ | Arrays | 2026-12-27 |
+| [Process Zeros and Neighbors in Grid](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/make-zeroes4042) | Easy | C++ | Arrays | 2026-12-28 |
+| [Rotate by 90 degree](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/rotate-by-90-degree-1587115621) | Medium | C++ | General DSA | 2026-12-28 |
+| [Sort 0s, 1s and 2s](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/sort-an-array-of-0s-1s-and-2s4231) | Medium | C++ | Arrays, Sorting | 2026-12-26 |
+| [Stock Buy and Sell – Max one Transaction Allowed](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/buy-stock-2) | Easy | C++ | Arrays | 2026-12-27 |
+| [Unique Number I](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-unique-number) | Easy | C++ | General DSA | 2026-12-25 |
+<!---GeeksforGeeks Problems End-->
+
+<!---Code360 Problems Start-->
+## Code360
+
+| Problem | Difficulty | Language | Topics | Date |
+| --- | :---: | :---: | --- | :---: |
+| [Longest Subarray With Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/longest-subarray-with-sum-k-6682399) | Easy | C++ | Arrays | 2026-12-26 |
+<!---Code360 Problems End-->
