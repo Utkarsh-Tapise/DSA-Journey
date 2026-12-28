@@ -6,6 +6,6 @@
 - **Approach:** Iterative Linear Scan
 - **Time Complexity:** O(n)
 - **Space Complexity:** O(1)
-- **Runtime:** 5 ms
-- **Memory:** 8.6 MB
+- **Runtime:** 9 ms
+- **Memory:** 8.4 MB
 - **Topics:** Math, Strings
