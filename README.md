@@ -8,10 +8,10 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 25 | 16 | 9 | 0 |
-| [CodeChef](./CodeChef) | 32 | 24 | 8 | 0 |
+| [CodeChef](./CodeChef) | 33 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 15 | 7 | 8 | 0 |
 | [Code360](./Code360) | 1 | 1 | 0 | 0 |
-| **Total** | **73** | **48** | **25** | **0** |
+| **Total** | **74** | **48** | **25** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -75,6 +75,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Odd Even](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/oddeven7) | Easy | C++ | cakewalk, raysh07_adm, start252 | 2026-08-20 |
 | [Parity](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/par2) | Easy | C++ | Basic Math, Mathematics, General DSA | 2026-10-15 |
 | [Pigeon Attack](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/pgnatk) | Easy | C++ | cakewalk, nishank_adm, start257 | 2026-09-23 |
+| [Practice Coding Problem](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Unrated/silmed) | Unrated | C++ | General DSA | 2026-12-28 |
 | [Pyramid of Bricks](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/bsex02) | Medium | C++ | Arrays, Binary Search, Data Structures | 2026-10-05 |
 | [Quantum Chips](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/quachs) | Easy | C++ | major_oasis_27, General DSA | 2026-09-24 |
 | [Reach Weight](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/reachwt) | Easy | C++ | raysh07_adm, start254, General DSA | 2026-09-07 |
