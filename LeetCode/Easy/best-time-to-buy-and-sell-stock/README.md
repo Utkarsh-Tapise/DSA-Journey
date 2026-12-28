@@ -1,0 +1,11 @@
+# Best Time to Buy and Sell Stock
+- **Link:** [https://leetcode.com/submissions/detail/2225742924/](https://leetcode.com/submissions/detail/2225742924/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 97.1 MB
+- **Topics:** Array, Dynamic Programming, Arrays
