@@ -1,0 +1,11 @@
+# Next Permutation
+- **Link:** [https://leetcode.com/submissions/detail/2225882794/](https://leetcode.com/submissions/detail/2225882794/)
+- **Platform:** LeetCode
+- **Difficulty:** Medium
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 15.6 MB
+- **Topics:** Array, Two Pointers, Arrays
