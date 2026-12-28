@@ -1,0 +1,11 @@
+# Max Consecutive Ones
+- **Link:** [https://leetcode.com/submissions/detail/2223901274/](https://leetcode.com/submissions/detail/2223901274/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 50.1 MB
+- **Topics:** Array, Arrays
