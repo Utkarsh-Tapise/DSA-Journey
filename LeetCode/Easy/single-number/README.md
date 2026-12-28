@@ -1,0 +1,11 @@
+# Single Number
+- **Link:** [https://leetcode.com/submissions/detail/2224401784/](https://leetcode.com/submissions/detail/2224401784/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** XOR Bit Manipulation
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 20.6 MB
+- **Topics:** Array, Bit Manipulation, Arrays
