@@ -1,0 +1,11 @@
+# Missing Number
+- **Link:** [https://leetcode.com/submissions/detail/2224374288/](https://leetcode.com/submissions/detail/2224374288/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Math / Sum Formula
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 21.7 MB
+- **Topics:** Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting, Arrays
