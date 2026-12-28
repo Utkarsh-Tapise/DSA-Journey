@@ -4,6 +4,6 @@
 - **Difficulty:** Easy
 - **Language:** cpp
 - **Approach:** Brute Force (Nested Loops)
-- **Time Complexity:** O(N * M)
-- **Space Complexity:** O(N * M)
+- **Time Complexity:** O(R * C)
+- **Space Complexity:** O(R * C)
 - **Topics:** Arrays
