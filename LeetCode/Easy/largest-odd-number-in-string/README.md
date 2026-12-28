@@ -1,0 +1,11 @@
+# Largest Odd Number in String
+- **Link:** [https://leetcode.com/submissions/detail/2224447310/](https://leetcode.com/submissions/detail/2224447310/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 16.8 MB
+- **Topics:** Math, String, Greedy, Strings
