@@ -3,9 +3,9 @@
 - **Platform:** LeetCode
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(n)
+- **Approach:** Binary Search
+- **Time Complexity:** O(log n)
 - **Space Complexity:** O(1)
 - **Runtime:** 8 ms
-- **Memory:** 263.8 MB
+- **Memory:** 263.6 MB
 - **Topics:** Array, Math, Two Pointers, Arrays, Searching
