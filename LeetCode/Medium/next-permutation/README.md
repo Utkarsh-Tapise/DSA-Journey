@@ -3,8 +3,8 @@
 - **Platform:** LeetCode
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(N)
+- **Approach:** Brute Force (Nested Loops)
+- **Time Complexity:** O(N^2)
 - **Space Complexity:** O(1)
 - **Runtime:** 0 ms
 - **Memory:** 15.6 MB
