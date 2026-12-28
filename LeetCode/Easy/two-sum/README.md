@@ -3,9 +3,9 @@
 - **Platform:** LeetCode
 - **Difficulty:** Easy
 - **Language:** python
-- **Approach:** Hash Map
-- **Time Complexity:** O(n)
-- **Space Complexity:** O(n)
-- **Runtime:** 3 ms
-- **Memory:** 20.5 MB
+- **Approach:** Brute Force (Nested Loops)
+- **Time Complexity:** O(n²)
+- **Space Complexity:** O(1)
+- **Runtime:** 4060 ms
+- **Memory:** 19.9 MB
 - **Topics:** Array, Hash Table, Arrays, Hash Map
