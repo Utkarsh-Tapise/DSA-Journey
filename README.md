@@ -62,6 +62,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Echo](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/echoecho) | Easy | C++ | binary-search, cakewalk, nishank_adm | 2026-09-23 |
 | [Equal Elements](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/equalele) | Medium | C++ | Frequency Arrays, Data Structures, Arrays | 2026-10-01 |
 | [Exams](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/examchef) | Easy | C++ | notsoloud, start111, General DSA | 2026-10-15 |
+| [First and Last](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Hard/fanla) | Hard | C++ | Hash Map, Bit Manipulation | 2026-12-28 |
 | [First and Last](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Unrated/fanla) | Unrated | C++ | General DSA | 2026-12-28 |
 | [Greater Average](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/avgproblem) | Easy | C++ | Basic Math, Mathematics, General DSA | 2026-10-15 |
 | [IOI Gold](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/ioi7) | Easy | C++ | cakewalk, raysh07_adm, start252 | 2026-08-19 |
