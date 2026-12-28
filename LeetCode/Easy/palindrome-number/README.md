@@ -1,0 +1,11 @@
+# Palindrome Number
+- **Link:** [https://leetcode.com/submissions/detail/2178728556/](https://leetcode.com/submissions/detail/2178728556/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 5 ms
+- **Memory:** 8.6 MB
+- **Topics:** Math, Strings
