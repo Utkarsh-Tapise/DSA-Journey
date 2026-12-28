@@ -2,10 +2,10 @@
 - **Link:** [https://leetcode.com/submissions/detail/2055441517/](https://leetcode.com/submissions/detail/2055441517/)
 - **Platform:** LeetCode
 - **Difficulty:** Easy
-- **Language:** python
-- **Approach:** Hash Map
-- **Time Complexity:** O(n)
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n log n)
 - **Space Complexity:** O(n)
 - **Runtime:** 0 ms
-- **Memory:** 20.1 MB
+- **Memory:** 14.9 MB
 - **Topics:** Array, Hash Table, Arrays, Hash Map
