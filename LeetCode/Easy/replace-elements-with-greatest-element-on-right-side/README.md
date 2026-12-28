@@ -1,0 +1,11 @@
+# Replace Elements with Greatest Element on Right Side
+- **Link:** [https://leetcode.com/submissions/detail/2225908572/](https://leetcode.com/submissions/detail/2225908572/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(1)
+- **Runtime:** 3 ms
+- **Memory:** 72.5 MB
+- **Topics:** Array, General DSA
