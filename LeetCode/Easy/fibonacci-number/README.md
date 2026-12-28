@@ -1,0 +1,11 @@
+# Fibonacci Number
+- **Link:** [https://leetcode.com/submissions/detail/2221978664/](https://leetcode.com/submissions/detail/2221978664/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
+- **Space Complexity:** O(1)
+- **Runtime:** 11 ms
+- **Memory:** 7.7 MB
+- **Topics:** Math, Dynamic Programming, Recursion, Memoization
