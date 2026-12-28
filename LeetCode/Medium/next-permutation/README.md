@@ -4,8 +4,8 @@
 - **Difficulty:** Medium
 - **Language:** cpp
 - **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(n)
+- **Time Complexity:** O(N)
 - **Space Complexity:** O(1)
 - **Runtime:** 0 ms
-- **Memory:** 15.8 MB
+- **Memory:** 15.6 MB
 - **Topics:** Array, Two Pointers, Arrays
