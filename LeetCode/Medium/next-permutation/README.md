@@ -3,9 +3,9 @@
 - **Platform:** LeetCode
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Brute Force (Nested Loops)
-- **Time Complexity:** O(N^2)
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
 - **Space Complexity:** O(1)
 - **Runtime:** 0 ms
-- **Memory:** 15.6 MB
+- **Memory:** 15.8 MB
 - **Topics:** Array, Two Pointers, Arrays
