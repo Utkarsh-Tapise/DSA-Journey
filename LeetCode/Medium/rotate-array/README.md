@@ -1,0 +1,11 @@
+# Rotate Array
+- **Link:** [https://leetcode.com/submissions/detail/2223919883/](https://leetcode.com/submissions/detail/2223919883/)
+- **Platform:** LeetCode
+- **Difficulty:** Medium
+- **Language:** cpp
+- **Approach:** Binary Search
+- **Time Complexity:** O(log n)
+- **Space Complexity:** O(1)
+- **Runtime:** 8 ms
+- **Memory:** 263.6 MB
+- **Topics:** Array, Math, Two Pointers, Arrays, Searching
