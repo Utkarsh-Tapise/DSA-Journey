@@ -6,6 +6,6 @@
 - **Approach:** Math / Sum Formula
 - **Time Complexity:** O(n)
 - **Space Complexity:** O(1)
-- **Runtime:** 1 ms
-- **Memory:** 21.8 MB
+- **Runtime:** 0 ms
+- **Memory:** 21.7 MB
 - **Topics:** Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting, Arrays
