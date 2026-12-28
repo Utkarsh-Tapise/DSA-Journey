@@ -3,9 +3,9 @@
 - **Platform:** LeetCode
 - **Difficulty:** Easy
 - **Language:** python
-- **Approach:** Iterative Linear Scan
+- **Approach:** Hash Map
 - **Time Complexity:** O(n)
-- **Space Complexity:** O(1)
-- **Runtime:** 491 ms
-- **Memory:** 19.8 MB
+- **Space Complexity:** O(n)
+- **Runtime:** 4 ms
+- **Memory:** 20.4 MB
 - **Topics:** Array, Hash Table, Arrays, Hash Map
