@@ -1,0 +1,11 @@
+# Valid Palindrome
+- **Link:** [https://leetcode.com/submissions/detail/2221908983/](https://leetcode.com/submissions/detail/2221908983/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 2 ms
+- **Memory:** 10.1 MB
+- **Topics:** Two Pointers, String, Strings
