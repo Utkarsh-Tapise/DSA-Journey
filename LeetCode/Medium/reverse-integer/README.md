@@ -1,0 +1,11 @@
+# Reverse Integer
+- **Link:** [https://leetcode.com/submissions/detail/2178718987/](https://leetcode.com/submissions/detail/2178718987/)
+- **Platform:** LeetCode
+- **Difficulty:** Medium
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 2 ms
+- **Memory:** 8.8 MB
+- **Topics:** Math, General DSA
