@@ -8,10 +8,10 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 25 | 16 | 9 | 0 |
-| [CodeChef](./CodeChef) | 31 | 23 | 8 | 0 |
+| [CodeChef](./CodeChef) | 32 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 15 | 7 | 8 | 0 |
 | [Code360](./Code360) | 1 | 1 | 0 | 0 |
-| **Total** | **72** | **47** | **25** | **0** |
+| **Total** | **73** | **48** | **25** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -68,6 +68,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Janmansh and Assignments](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/jassignments) | Easy | C++ | Arithmetic, Mathematics, Basic Math | 2026-10-15 |
 | [Maximum Dance Partners](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Medium/madner) | Medium | C++ | Greedy, Algorithms, General DSA | 2026-09-24 |
 | [Maximum Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/maxsum77) | Easy | C++ | raysh07_adm, start254, General DSA | 2026-09-08 |
+| [Minimum number of Flips](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/minflips) | Easy | C++ | General DSA | 2026-12-28 |
 | [Mirror Swap](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/mrswap) | Easy | C++ | cakewalk, raysh07_adm, start252 | 2026-08-20 |
 | [Missing Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/missingnum7) | Easy | C++ | raysh07_adm, start254, Arrays | 2026-09-07 |
 | [Next Level](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/CodeChef/Easy/nlvel) | Easy | C++ | major_oasis_27, General DSA | 2026-10-05 |
