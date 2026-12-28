@@ -6,6 +6,6 @@
 - **Approach:** Hash Map
 - **Time Complexity:** O(n)
 - **Space Complexity:** O(n)
-- **Runtime:** 4 ms
-- **Memory:** 20.4 MB
+- **Runtime:** 0 ms
+- **Memory:** 20.3 MB
 - **Topics:** Array, Hash Table, Arrays, Hash Map
