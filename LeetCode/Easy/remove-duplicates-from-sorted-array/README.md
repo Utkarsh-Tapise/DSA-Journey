@@ -1,0 +1,11 @@
+# Remove Duplicates from Sorted Array
+- **Link:** [https://leetcode.com/submissions/detail/2223893853/](https://leetcode.com/submissions/detail/2223893853/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 22.5 MB
+- **Topics:** Array, Two Pointers, Arrays, Sorting
