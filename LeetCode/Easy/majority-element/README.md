@@ -7,4 +7,5 @@
 - **Time Complexity:** O(N)
 - **Space Complexity:** O(1)
 - **Runtime:** 0 ms
+- **Memory:** 42.1 MB
 - **Topics:** Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm, Arrays, Hash Map
