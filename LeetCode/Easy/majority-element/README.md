@@ -4,8 +4,8 @@
 - **Difficulty:** Easy
 - **Language:** cpp
 - **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(n)
-- **Space Complexity:** O(1)
-- **Runtime:** 3 ms
+- **Time Complexity:** O(n log n)
+- **Space Complexity:** O(n)
+- **Runtime:** 0 ms
 - **Memory:** 42.2 MB
 - **Topics:** Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm, Arrays, Hash Map
