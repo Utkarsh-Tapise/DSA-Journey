@@ -7,5 +7,5 @@
 - **Time Complexity:** O(n)
 - **Space Complexity:** O(1)
 - **Runtime:** 0 ms
-- **Memory:** 20.7 MB
+- **Memory:** 20.6 MB
 - **Topics:** Array, Bit Manipulation, Arrays
