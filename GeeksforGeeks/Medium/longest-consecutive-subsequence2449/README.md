@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Sorting + Scan
-- **Time Complexity:** O(N log N)
-- **Space Complexity:** O(1) or O(log N) depending on sorting implementation
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(N)
 - **Topics:** General DSA
