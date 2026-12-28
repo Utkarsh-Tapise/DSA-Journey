@@ -6,6 +6,6 @@
 - **Approach:** Iterative Linear Scan
 - **Time Complexity:** O(n)
 - **Space Complexity:** O(1)
-- **Runtime:** 96 ms
-- **Memory:** 27.3 MB
+- **Runtime:** 94 ms
+- **Memory:** 27 MB
 - **Topics:** Two Pointers, String, Strings, Bit Manipulation
