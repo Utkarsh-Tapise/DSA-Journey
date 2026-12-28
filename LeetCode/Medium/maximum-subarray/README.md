@@ -1,0 +1,11 @@
+# Maximum Subarray
+- **Link:** [https://leetcode.com/submissions/detail/2225327829/](https://leetcode.com/submissions/detail/2225327829/)
+- **Platform:** LeetCode
+- **Difficulty:** Medium
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 71.8 MB
+- **Topics:** Array, Divide and Conquer, Dynamic Programming, Arrays
