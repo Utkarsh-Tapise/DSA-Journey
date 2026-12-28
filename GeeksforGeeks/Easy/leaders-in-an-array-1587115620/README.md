@@ -4,6 +4,6 @@
 - **Difficulty:** Easy
 - **Language:** cpp
 - **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(N)
-- **Space Complexity:** O(N)
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(n)
 - **Topics:** Arrays
