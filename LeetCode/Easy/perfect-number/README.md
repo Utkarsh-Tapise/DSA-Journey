@@ -6,6 +6,6 @@
 - **Approach:** Iterative Linear Scan
 - **Time Complexity:** O(n)
 - **Space Complexity:** O(1)
-- **Runtime:** 0 ms
+- **Runtime:** 2090 ms
 - **Memory:** 7.7 MB
 - **Topics:** Math, General DSA
