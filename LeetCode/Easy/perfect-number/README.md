@@ -1,0 +1,11 @@
+# Perfect Number
+- **Link:** [https://leetcode.com/submissions/detail/2178751718/](https://leetcode.com/submissions/detail/2178751718/)
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Language:** cpp
+- **Approach:** Iterative Linear Scan
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+- **Runtime:** 0 ms
+- **Memory:** 7.7 MB
+- **Topics:** Math, General DSA
