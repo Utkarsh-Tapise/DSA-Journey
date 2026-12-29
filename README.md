@@ -119,6 +119,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
+| [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Medium/subarray-sums-i-1467103) | Medium | C++ | Arrays | 2026-12-29 |
 | [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/subarray-sums-i-1467103) | Unrated | C++ | Arrays | 2026-12-29 |
 | [Longest Subarray With Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/longest-subarray-with-sum-k-6682399) | Easy | C++ | Arrays | 2026-12-26 |
 <!---Code360 Problems End-->
