@@ -7,11 +7,11 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
-| [LeetCode](./LeetCode) | 27 | 16 | 11 | 0 |
+| [LeetCode](./LeetCode) | 28 | 17 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 19 | 9 | 10 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **102** | **65** | **29** | **0** |
+| **Total** | **103** | **66** | **29** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -32,6 +32,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Move Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/move-zeroes) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
 | [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/next-permutation) | Medium | C++ | Array, Two Pointers, Arrays | 2026-12-27 |
 | [Palindrome Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/palindrome-number) | Easy | C++ | Strings | 2026-12-29 |
+| [Pascal's Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/pascals-triangle) | Easy | C++ | General DSA | 2026-12-29 |
 | [Perfect Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/perfect-number) | Easy | C++ | Math, General DSA | 2026-10-22 |
 | [Rearrange Array Elements by Sign](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/rearrange-array-elements-by-sign) | Medium | C++ | Array, Two Pointers, Simulation | 2026-12-27 |
 | [Remove Duplicates from Sorted Array](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/remove-duplicates-from-sorted-array) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
