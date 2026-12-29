@@ -7,11 +7,11 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
-| [LeetCode](./LeetCode) | 29 | 18 | 11 | 0 |
+| [LeetCode](./LeetCode) | 30 | 18 | 12 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 20 | 9 | 11 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **105** | **67** | **30** | **0** |
+| **Total** | **106** | **67** | **31** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -25,6 +25,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Fibonacci Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/fibonacci-number) | Easy | C++ | Math, Dynamic Programming, Recursion | 2026-12-21 |
 | [Largest Odd Number in String](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/largest-odd-number-in-string) | Easy | C++ | Math, String, Greedy | 2026-12-25 |
 | [Longest Consecutive Sequence](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/longest-consecutive-sequence) | Medium | C++ | Array, Hash Table, Union-Find | 2026-12-27 |
+| [Majority Element II](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/majority-element-ii) | Medium | C++ | Arrays | 2026-12-29 |
 | [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/majority-element) | Easy | C++ | Array, Hash Table, Divide and Conquer | 2026-12-26 |
 | [Max Consecutive Ones](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/max-consecutive-ones) | Easy | C++ | Array, Arrays | 2026-12-24 |
 | [Maximum Subarray](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/maximum-subarray) | Medium | C++ | Array, Divide and Conquer, Dynamic Programming | 2026-12-26 |
