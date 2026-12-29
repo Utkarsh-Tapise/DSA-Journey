@@ -3,7 +3,7 @@
 - **Platform:** LeetCode
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(N^2)
-- **Space Complexity:** O(1)
+- **Approach:** Hash Map
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(n)
 - **Topics:** Arrays, Hash Map
