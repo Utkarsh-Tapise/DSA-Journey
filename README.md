@@ -43,7 +43,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Set Matrix Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/set-matrix-zeroes) | Medium | C++ | Arrays | 2026-12-28 |
 | [Single Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/single-number) | Easy | C++ | Array, Bit Manipulation, Arrays | 2026-12-25 |
 | [Sort Colors](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/sort-colors) | Medium | C++ | Array, Two Pointers, Sorting | 2026-12-26 |
-| [Subarray Sum Equals K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/subarray-sum-equals-k) | Medium | C++ | Arrays | 2026-12-29 |
+| [Subarray Sum Equals K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/subarray-sum-equals-k) | Medium | C++ | Arrays, Hash Map | 2026-12-29 |
 | [Two Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/two-sum) | Easy | C++ | Array, Hash Table, Arrays | 2026-12-26 |
 | [Valid Palindrome](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/valid-palindrome) | Easy | C++ | Two Pointers, String, Strings | 2026-12-21 |
 <!---LeetCode Problems End-->
