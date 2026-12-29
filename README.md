@@ -10,8 +10,8 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [LeetCode](./LeetCode) | 27 | 16 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 16 | 7 | 9 | 0 |
-| [Code360](./Code360) | 16 | 11 | 0 | 0 |
-| **Total** | **94** | **58** | **28** | **0** |
+| [Code360](./Code360) | 19 | 14 | 0 | 0 |
+| **Total** | **97** | **61** | **28** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -119,6 +119,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
+| [Alpha Hill](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/alpha-hill-6581921) | Easy | C++ | Strings, Bit Manipulation | 2026-12-29 |
+| [Alpha-Ramp](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/alpha-ramp-6581888) | Easy | C++ | Strings, Bit Manipulation | 2026-12-29 |
+| [Alpha-Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/alpha-triangle-6581429) | Easy | C++ | Strings, Bit Manipulation | 2026-12-29 |
 | [Binary Number Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/binary-number-triangle-6581890) | Easy | C++ | Bit Manipulation, Math | 2026-12-29 |
 | [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Medium/subarray-sums-i-1467103) | Medium | C++ | Arrays | 2026-12-29 |
 | [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/subarray-sums-i-1467103) | Unrated | C++ | Arrays | 2026-12-29 |
