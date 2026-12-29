@@ -7,11 +7,11 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
-| [LeetCode](./LeetCode) | 25 | 16 | 9 | 0 |
+| [LeetCode](./LeetCode) | 26 | 16 | 10 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 15 | 7 | 8 | 0 |
 | [Code360](./Code360) | 1 | 1 | 0 | 0 |
-| **Total** | **76** | **48** | **25** | **0** |
+| **Total** | **77** | **48** | **26** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -43,6 +43,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Set Matrix Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/set-matrix-zeroes) | Medium | C++ | Arrays | 2026-12-28 |
 | [Single Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/single-number) | Easy | C++ | Array, Bit Manipulation, Arrays | 2026-12-25 |
 | [Sort Colors](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/sort-colors) | Medium | C++ | Array, Two Pointers, Sorting | 2026-12-26 |
+| [Spiral Matrix](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/spiral-matrix) | Medium | C++ | Arrays | 2026-12-29 |
 | [Two Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/two-sum) | Easy | C++ | Array, Hash Table, Arrays | 2026-12-26 |
 | [Valid Palindrome](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/valid-palindrome) | Easy | C++ | Two Pointers, String, Strings | 2026-12-21 |
 <!---LeetCode Problems End-->
