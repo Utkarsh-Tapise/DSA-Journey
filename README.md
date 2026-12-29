@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 29 | 18 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 19 | 9 | 10 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 20 | 9 | 11 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **104** | **67** | **29** | **0** |
+| **Total** | **105** | **67** | **30** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -111,6 +111,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Max Sum of 2 Smallest Across Subarrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/max-sum-in-sub-arrays0824) | Medium | C++ | General DSA | 2026-12-27 |
 | [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/next-permutation5226) | Medium | C++ | Arrays | 2026-12-27 |
 | [Palindrome Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/palindrome0746) | Easy | C++ | Strings | 2026-12-29 |
+| [Pascal Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/pascal-triangle0652) | Medium | C++ | General DSA | 2026-12-29 |
 | [Process Zeros and Neighbors in Grid](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/make-zeroes4042) | Easy | C++ | Arrays | 2026-12-28 |
 | [Reverse Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/reverse-digit0316) | Easy | C++ | Math | 2026-12-29 |
 | [Rotate by 90 degree](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/rotate-by-90-degree-1587115621) | Medium | C++ | General DSA | 2026-12-28 |
