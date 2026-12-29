@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 27 | 16 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 17 | 7 | 10 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 18 | 8 | 10 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **100** | **63** | **29** | **0** |
+| **Total** | **101** | **64** | **29** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -31,7 +31,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Missing Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/missing-number) | Easy | C++ | Array, Hash Table, Math | 2026-12-25 |
 | [Move Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/move-zeroes) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
 | [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/next-permutation) | Medium | C++ | Array, Two Pointers, Arrays | 2026-12-27 |
-| [Palindrome Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/palindrome-number) | Easy | C++ | Math, Strings | 2026-12-20 |
+| [Palindrome Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/palindrome-number) | Easy | C++ | Strings | 2026-12-29 |
 | [Perfect Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/perfect-number) | Easy | C++ | Math, General DSA | 2026-10-22 |
 | [Rearrange Array Elements by Sign](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/rearrange-array-elements-by-sign) | Medium | C++ | Array, Two Pointers, Simulation | 2026-12-27 |
 | [Remove Duplicates from Sorted Array](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/remove-duplicates-from-sorted-array) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
@@ -109,6 +109,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Max Sum of 2 Smallest Across Subarrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/max-sum-in-sub-arrays0824) | Medium | C++ | General DSA | 2026-12-27 |
 | [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/next-permutation5226) | Medium | C++ | Arrays | 2026-12-27 |
 | [Process Zeros and Neighbors in Grid](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/make-zeroes4042) | Easy | C++ | Arrays | 2026-12-28 |
+| [Reverse Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/reverse-digit0316) | Easy | C++ | Math | 2026-12-29 |
 | [Rotate by 90 degree](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/rotate-by-90-degree-1587115621) | Medium | C++ | General DSA | 2026-12-28 |
 | [Sort 0s, 1s and 2s](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/sort-an-array-of-0s-1s-and-2s4231) | Medium | C++ | Arrays, Sorting | 2026-12-26 |
 | [Stock Buy and Sell – Max one Transaction Allowed](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/buy-stock-2) | Easy | C++ | Arrays | 2026-12-27 |
