@@ -6,4 +6,4 @@
 - **Approach:** Iterative Linear Scan
 - **Time Complexity:** O(N^2)
 - **Space Complexity:** O(1)
-- **Topics:** Arrays
+- **Topics:** Arrays, Hash Map
