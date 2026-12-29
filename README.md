@@ -10,8 +10,8 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [LeetCode](./LeetCode) | 27 | 16 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 16 | 7 | 9 | 0 |
-| [Code360](./Code360) | 4 | 1 | 0 | 0 |
-| **Total** | **82** | **48** | **28** | **0** |
+| [Code360](./Code360) | 6 | 1 | 0 | 0 |
+| **Total** | **84** | **48** | **28** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -124,4 +124,5 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Longest Subarray With Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/longest-subarray-with-sum-k-6682399) | Easy | C++ | Arrays | 2026-12-26 |
 | [N](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/n-forest-6570177) | Unrated | C++ | Bit Manipulation | 2026-12-29 |
 | [N/2](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/n-2-forest-6570178) | Unrated | C++ | General DSA | 2026-12-29 |
+| [Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/triangle-6573690) | Unrated | C++ | Bit Manipulation | 2026-12-29 |
 <!---Code360 Problems End-->
