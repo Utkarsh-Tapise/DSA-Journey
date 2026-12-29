@@ -10,8 +10,8 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [LeetCode](./LeetCode) | 27 | 16 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 16 | 7 | 9 | 0 |
-| [Code360](./Code360) | 1 | 1 | 0 | 0 |
-| **Total** | **79** | **48** | **28** | **0** |
+| [Code360](./Code360) | 2 | 1 | 0 | 0 |
+| **Total** | **80** | **48** | **28** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -119,5 +119,6 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
+| [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/subarray-sums-i-1467103) | Unrated | C++ | Arrays | 2026-12-29 |
 | [Longest Subarray With Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/longest-subarray-with-sum-k-6682399) | Easy | C++ | Arrays | 2026-12-26 |
 <!---Code360 Problems End-->
