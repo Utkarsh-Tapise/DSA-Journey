@@ -10,8 +10,8 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [LeetCode](./LeetCode) | 27 | 16 | 11 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 16 | 7 | 9 | 0 |
-| [Code360](./Code360) | 9 | 4 | 0 | 0 |
-| **Total** | **87** | **51** | **28** | **0** |
+| [Code360](./Code360) | 14 | 9 | 0 | 0 |
+| **Total** | **92** | **56** | **28** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -119,15 +119,19 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
+| [Binary Number Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/binary-number-triangle-6581890) | Easy | C++ | Bit Manipulation, Math | 2026-12-29 |
 | [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Medium/subarray-sums-i-1467103) | Medium | C++ | Arrays | 2026-12-29 |
 | [Count All Subarrays With Given Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/subarray-sums-i-1467103) | Unrated | C++ | Arrays | 2026-12-29 |
+| [Increasing Number Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/increasing-number-triangle-6581893) | Easy | C++ | Bit Manipulation | 2026-12-29 |
 | [Longest Subarray With Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/longest-subarray-with-sum-k-6682399) | Easy | C++ | Arrays | 2026-12-26 |
 | [N-Forest](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/n-forest-6570177) | Easy | C++ | Bit Manipulation | 2026-12-29 |
 | [N-Triangles](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/n-triangles-6573689) | Easy | C++ | Bit Manipulation | 2026-12-29 |
 | [N](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/n-forest-6570177) | Unrated | C++ | Bit Manipulation | 2026-12-29 |
 | [N/2-Forest](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/n-2-forest-6570178) | Easy | C++ | General DSA | 2026-12-29 |
 | [N/2](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Unrated/n-2-forest-6570178) | Unrated | C++ | General DSA | 2026-12-29 |
+| [Number Crown](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/number-crown-6581894) | Easy | C++ | Bit Manipulation | 2026-12-29 |
 | [Reverse Number Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/reverse-number-triangle-6581889) | Easy | C++ | Bit Manipulation | 2026-12-29 |
+| [Rotated Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/rotated-triangle-6573688) | Easy | C++ | Bit Manipulation | 2026-12-29 |
 | [Seeding](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/seeding-6581892) | Easy | C++ | General DSA | 2026-12-29 |
 | [Star Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/star-triangle-6573671) | Easy | C++ | General DSA | 2026-12-29 |
 | [Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/Code360/Easy/triangle-6573690) | Easy | C++ | Bit Manipulation | 2026-12-29 |
