@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 32 | 18 | 14 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 21 | 9 | 12 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 22 | 9 | 13 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **109** | **67** | **34** | **0** |
+| **Total** | **110** | **67** | **35** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -101,6 +101,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
+| [4 Sum - All Quadruples](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/find-all-four-sum-numbers1732) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
 | [All Pairs with Sum from 2 Arrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-all-pairs-whose-sum-is-x5808) | Easy | C++ | Sorting, Hash Map | 2026-12-26 |
 | [Alternate Positive Negative](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/array-of-alternate-ve-and-ve-nos1401) | Easy | C++ | Arrays | 2026-12-27 |
 | [Array Leaders](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/leaders-in-an-array-1587115620) | Easy | C++ | Arrays | 2026-12-27 |
