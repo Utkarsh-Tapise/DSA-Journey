@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 31 | 18 | 13 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 20 | 9 | 11 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 21 | 9 | 12 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **107** | **67** | **32** | **0** |
+| **Total** | **108** | **67** | **33** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -104,6 +104,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Alternate Positive Negative](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/array-of-alternate-ve-and-ve-nos1401) | Easy | C++ | Arrays | 2026-12-27 |
 | [Array Leaders](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/leaders-in-an-array-1587115620) | Easy | C++ | Arrays | 2026-12-27 |
 | [Binary Search](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/who-will-win-1587115621) | Easy | C++ | General DSA | 2026-12-25 |
+| [Closest Three Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/three-sum-closest) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
 | [Dividing Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/count-digits-in-given-number-n-which-divide-n3331) | Medium | C++ | Strings, Hash Map | 2026-12-29 |
 | [Kadane's Algorithm](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/kadanes-algorithm-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
 | [Longest Consecutive Subsequence](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-consecutive-subsequence2449) | Medium | C++ | General DSA | 2026-12-27 |
