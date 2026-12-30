@@ -7,11 +7,11 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
-| [LeetCode](./LeetCode) | 31 | 18 | 13 | 0 |
+| [LeetCode](./LeetCode) | 32 | 18 | 14 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 21 | 9 | 12 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **108** | **67** | **33** | **0** |
+| **Total** | **109** | **67** | **34** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -21,6 +21,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
 | [3Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/3sum) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
+| [4Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/4sum) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
 | [Best Time to Buy and Sell Stock](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/best-time-to-buy-and-sell-stock) | Easy | C++ | Array, Dynamic Programming, Arrays | 2026-12-27 |
 | [Check if Array Is Sorted and Rotated](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/check-if-array-is-sorted-and-rotated) | Easy | C++ | Array, Arrays, Sorting | 2026-12-24 |
 | [Fibonacci Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/fibonacci-number) | Easy | C++ | Math, Dynamic Programming, Recursion | 2026-12-21 |
