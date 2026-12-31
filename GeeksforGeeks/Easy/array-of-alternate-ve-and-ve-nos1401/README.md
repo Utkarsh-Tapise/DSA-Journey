@@ -6,4 +6,4 @@
 - **Approach:** Iterative Linear Scan
 - **Time Complexity:** O(N)
 - **Space Complexity:** O(N)
-- **Topics:** Arrays
+- **Topics:** Arrays, General DSA
