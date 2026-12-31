@@ -101,28 +101,28 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Problem | Difficulty | Language | Topics | Date |
 | --- | :---: | :---: | --- | :---: |
-| [4 Sum - All Quadruples](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/find-all-four-sum-numbers1732) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
-| [All Pairs with Sum from 2 Arrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-all-pairs-whose-sum-is-x5808) | Easy | C++ | Sorting, Hash Map | 2026-12-26 |
-| [Alternate Positive Negative](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/array-of-alternate-ve-and-ve-nos1401) | Easy | C++ | Arrays | 2026-12-27 |
+| [4 Sum - All Quadruples](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/find-all-four-sum-numbers1732) | Medium | C++ | Arrays, Sorting, General DSA | 2026-12-30 |
+| [All Pairs with Sum from 2 Arrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-all-pairs-whose-sum-is-x5808) | Easy | C++ | Sorting, Hash Map, General DSA | 2026-12-26 |
+| [Alternate Positive Negative](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/array-of-alternate-ve-and-ve-nos1401) | Easy | C++ | Arrays, General DSA | 2026-12-27 |
 | [Array Leaders](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/leaders-in-an-array-1587115620) | Easy | C++ | Arrays | 2026-12-27 |
-| [Binary Search](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/who-will-win-1587115621) | Easy | C++ | General DSA | 2026-12-25 |
+| [Binary Search](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/who-will-win-1587115621) | Easy | C++ | General DSA, Searching | 2026-12-25 |
 | [Closest Three Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/three-sum-closest) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
-| [Dividing Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/count-digits-in-given-number-n-which-divide-n3331) | Medium | C++ | Strings, Hash Map | 2026-12-29 |
-| [Kadane's Algorithm](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/kadanes-algorithm-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
+| [Dividing Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/count-digits-in-given-number-n-which-divide-n3331) | Medium | C++ | Strings, Hash Map, General DSA | 2026-12-29 |
+| [Kadane's Algorithm](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/kadanes-algorithm-1587115620) | Medium | C++ | Arrays, General DSA | 2026-12-26 |
 | [Largest Subarray with 0 Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/largest-subarray-with-0-sum) | Medium | C++ | Arrays, Hash Map | 2026-12-31 |
 | [Longest Consecutive Subsequence](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-consecutive-subsequence2449) | Medium | C++ | General DSA | 2026-12-27 |
 | [Longest Subarray with Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-sub-array-with-sum-k0809) | Medium | C++ | Arrays, Hash Map | 2026-12-26 |
-| [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/majority-element-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
+| [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/majority-element-1587115620) | Medium | C++ | Arrays, General DSA | 2026-12-26 |
 | [Matrix Spiral Traversal](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/spirally-traversing-a-matrix-1587115621) | Medium | C++ | Arrays | 2026-12-29 |
 | [Max Sum of 2 Smallest Across Subarrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/max-sum-in-sub-arrays0824) | Medium | C++ | General DSA | 2026-12-27 |
-| [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/next-permutation5226) | Medium | C++ | Arrays | 2026-12-27 |
+| [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/next-permutation5226) | Medium | C++ | Arrays, General DSA | 2026-12-27 |
 | [Palindrome Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/palindrome0746) | Easy | C++ | Strings | 2026-12-29 |
 | [Pascal Triangle](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/pascal-triangle0652) | Medium | C++ | General DSA | 2026-12-29 |
 | [Process Zeros and Neighbors in Grid](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/make-zeroes4042) | Easy | C++ | Arrays | 2026-12-28 |
-| [Reverse Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/reverse-digit0316) | Easy | C++ | Math | 2026-12-29 |
+| [Reverse Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/reverse-digit0316) | Easy | C++ | Math, General DSA | 2026-12-29 |
 | [Rotate by 90 degree](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/rotate-by-90-degree-1587115621) | Medium | C++ | General DSA | 2026-12-28 |
 | [Sort 0s, 1s and 2s](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/sort-an-array-of-0s-1s-and-2s4231) | Medium | C++ | Arrays, Sorting | 2026-12-26 |
-| [Stock Buy and Sell – Max one Transaction Allowed](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/buy-stock-2) | Easy | C++ | Arrays | 2026-12-27 |
+| [Stock Buy and Sell – Max one Transaction Allowed](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/buy-stock-2) | Easy | C++ | Arrays, General DSA | 2026-12-27 |
 | [Unique Number I](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-unique-number) | Easy | C++ | General DSA | 2026-12-25 |
 <!---GeeksforGeeks Problems End-->
 
