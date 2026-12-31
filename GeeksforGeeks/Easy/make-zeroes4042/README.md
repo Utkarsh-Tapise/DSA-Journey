@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Easy
 - **Language:** cpp
-- **Approach:** Brute Force (Nested Loops)
-- **Time Complexity:** O(R * C)
-- **Space Complexity:** O(R * C)
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
+- **Space Complexity:** O(1)
 - **Topics:** Arrays
