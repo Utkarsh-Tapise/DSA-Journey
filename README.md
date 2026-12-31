@@ -7,11 +7,11 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 
 | Platform | Solved | Easy | Medium | Hard |
 | --- | :---: | :---: | :---: | :---: |
-| [LeetCode](./LeetCode) | 32 | 18 | 14 | 0 |
+| [LeetCode](./LeetCode) | 33 | 18 | 15 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
 | [GeeksforGeeks](./GeeksforGeeks) | 24 | 9 | 15 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **112** | **67** | **37** | **0** |
+| **Total** | **113** | **67** | **38** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -31,6 +31,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/majority-element) | Easy | C++ | Array, Hash Table, Divide and Conquer | 2026-12-26 |
 | [Max Consecutive Ones](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/max-consecutive-ones) | Easy | C++ | Array, Arrays | 2026-12-24 |
 | [Maximum Subarray](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/maximum-subarray) | Medium | C++ | Array, Divide and Conquer, Dynamic Programming | 2026-12-26 |
+| [Merge Intervals](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/merge-intervals) | Medium | C++ | Sorting | 2026-12-31 |
 | [Missing Number](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/missing-number) | Easy | C++ | Array, Hash Table, Math | 2026-12-25 |
 | [Move Zeroes](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Easy/move-zeroes) | Easy | C++ | Array, Two Pointers, Arrays | 2026-12-24 |
 | [Next Permutation](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/LeetCode/Medium/next-permutation) | Medium | C++ | Array, Two Pointers, Arrays | 2026-12-27 |
