@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Hash Map
-- **Time Complexity:** O(N * U)
-- **Space Complexity:** O(U)
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
+- **Space Complexity:** O(1)
 - **Topics:** Strings, Hash Map, General DSA
