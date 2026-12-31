@@ -6,4 +6,4 @@
 - **Approach:** Iterative Linear Scan
 - **Time Complexity:** O(log10(n))
 - **Space Complexity:** O(1)
-- **Topics:** Math
+- **Topics:** Math, General DSA
