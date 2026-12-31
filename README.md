@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 32 | 18 | 14 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 22 | 9 | 13 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 23 | 9 | 14 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **110** | **67** | **35** | **0** |
+| **Total** | **111** | **67** | **36** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -109,6 +109,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Closest Three Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/three-sum-closest) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
 | [Dividing Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/count-digits-in-given-number-n-which-divide-n3331) | Medium | C++ | Strings, Hash Map | 2026-12-29 |
 | [Kadane's Algorithm](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/kadanes-algorithm-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
+| [Largest Subarray with 0 Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/largest-subarray-with-0-sum) | Medium | C++ | Arrays, Hash Map | 2026-12-31 |
 | [Longest Consecutive Subsequence](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-consecutive-subsequence2449) | Medium | C++ | General DSA | 2026-12-27 |
 | [Longest Subarray with Sum K](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/longest-sub-array-with-sum-k0809) | Medium | C++ | Arrays, Hash Map | 2026-12-26 |
 | [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/majority-element-1587115620) | Medium | C++ | Arrays | 2026-12-26 |
