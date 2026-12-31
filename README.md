@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 32 | 18 | 14 | 0 |
 | [CodeChef](./CodeChef) | 35 | 24 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 23 | 9 | 14 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 24 | 9 | 15 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **111** | **67** | **36** | **0** |
+| **Total** | **112** | **67** | **37** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -107,6 +107,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Array Leaders](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/leaders-in-an-array-1587115620) | Easy | C++ | Arrays | 2026-12-27 |
 | [Binary Search](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/who-will-win-1587115621) | Easy | C++ | General DSA, Searching | 2026-12-25 |
 | [Closest Three Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/three-sum-closest) | Medium | C++ | Arrays, Sorting | 2026-12-30 |
+| [Count Subarrays with XOR](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/count-subarray-with-given-xor) | Medium | C++ | Hash Map, Bit Manipulation | 2026-12-31 |
 | [Dividing Digits](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/count-digits-in-given-number-n-which-divide-n3331) | Medium | C++ | Strings, Hash Map, General DSA | 2026-12-29 |
 | [Kadane's Algorithm](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/kadanes-algorithm-1587115620) | Medium | C++ | Arrays, General DSA | 2026-12-26 |
 | [Largest Subarray with 0 Sum](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/largest-subarray-with-0-sum) | Medium | C++ | Arrays, Hash Map | 2026-12-31 |
