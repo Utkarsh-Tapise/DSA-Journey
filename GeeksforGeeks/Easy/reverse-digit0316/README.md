@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Easy
 - **Language:** cpp
-- **Approach:** Iterative Linear Scan
-- **Time Complexity:** O(log10(n))
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
 - **Space Complexity:** O(1)
 - **Topics:** Math, General DSA
