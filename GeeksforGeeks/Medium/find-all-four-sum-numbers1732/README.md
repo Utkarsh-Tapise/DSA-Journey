@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Sorting + Scan
-- **Time Complexity:** O(n^3)
-- **Space Complexity:** O(1) auxiliary space, excluding the space required for the output vector
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
+- **Space Complexity:** O(1)
 - **Topics:** Arrays, Sorting, General DSA
