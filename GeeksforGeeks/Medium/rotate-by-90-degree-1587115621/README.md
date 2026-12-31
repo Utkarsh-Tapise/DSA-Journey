@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Medium
 - **Language:** cpp
-- **Approach:** Brute Force (Nested Loops)
-- **Time Complexity:** O(n^2)
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
 - **Space Complexity:** O(1)
 - **Topics:** General DSA
