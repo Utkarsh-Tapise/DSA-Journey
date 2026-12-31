@@ -3,7 +3,7 @@
 - **Platform:** GeeksforGeeks
 - **Difficulty:** Easy
 - **Language:** cpp
-- **Approach:** Hash Map
-- **Time Complexity:** O(N log N + M)
-- **Space Complexity:** O(M)
+- **Approach:** Direct Logic
+- **Time Complexity:** O(1)
+- **Space Complexity:** O(1)
 - **Topics:** Sorting, Hash Map, General DSA
