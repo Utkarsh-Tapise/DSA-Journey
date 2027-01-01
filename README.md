@@ -9,9 +9,9 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | --- | :---: | :---: | :---: | :---: |
 | [LeetCode](./LeetCode) | 33 | 18 | 15 | 0 |
 | [CodeChef](./CodeChef) | 39 | 28 | 8 | 0 |
-| [GeeksforGeeks](./GeeksforGeeks) | 46 | 26 | 20 | 0 |
+| [GeeksforGeeks](./GeeksforGeeks) | 47 | 26 | 21 | 0 |
 | [Code360](./Code360) | 21 | 16 | 0 | 0 |
-| **Total** | **139** | **88** | **43** | **0** |
+| **Total** | **140** | **88** | **44** | **0** |
 
 <!---DSA-Hub Stats End-->
 
@@ -129,6 +129,7 @@ My DSA Journey synced automatically from Code Baby Dashboard via DSA-Hub
 | [Majority Element](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/majority-element-1587115620) | Medium | C++ | Arrays, General DSA | 2026-12-31 |
 | [Matrix Spiral Traversal](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/spirally-traversing-a-matrix-1587115621) | Medium | C++ | Arrays | 2026-12-31 |
 | [Max Sum of 2 Smallest Across Subarrays](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/max-sum-in-sub-arrays0824) | Medium | C++ | General DSA | 2026-12-31 |
+| [Merge Without Extra Space](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Medium/merge-two-sorted-arrays-1587115620) | Medium | C++ | Sorting | 2027-01-01 |
 | [Middle of Three](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/middle-of-three2926) | Easy | C++ | General DSA | 2026-12-31 |
 | [Missing And Repeating](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/find-missing-and-repeating2512) | Easy | C++ | General DSA | 2026-12-31 |
 | [Missing in Array](https://github.com/Utkarsh-Tapise/DSA-Journey/tree/main/GeeksforGeeks/Easy/missing-number-in-array1416) | Easy | C++ | Arrays | 2026-12-31 |
