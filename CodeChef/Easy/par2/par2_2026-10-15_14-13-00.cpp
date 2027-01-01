@@ -1,25 +1,17 @@
-<html>
-            <head>
-                <meta name='robots' content='noindex, nofollow' />
-            </head>
-            <body>
-                <pre>#include &lt;bits/stdc++.h&gt;
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
 	int t , n;
-	cin&gt;&gt;t;
+	cin>>t;
 	while(t--){
-	    cin&gt;&gt;n;
+	    cin>>n;
 	    if(n%2==0){
-	        cout&lt;&lt;&quot;Yes\n&quot;;
+	        cout<<"Yes\n";
 	    }
 	    else{
-	        cout&lt;&lt;&quot;No\n&quot;;
+	        cout<<"No\n";
 	    }
 	}
 
 }
-</pre>
-            </body>
-        </html>
