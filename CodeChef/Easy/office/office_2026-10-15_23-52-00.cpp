@@ -1,20 +1,12 @@
-<html>
-            <head>
-                <meta name='robots' content='noindex, nofollow' />
-            </head>
-            <body>
-                <pre>#include &lt;bits/stdc++.h&gt;
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
 	int t,x,y;
-	cin&gt;&gt;t;
+	cin>>t;
 	while(t--){
-	    cin&gt;&gt;x&gt;&gt;y;
-	    cout&lt;&lt;x*4 + y&lt;&lt;endl;
+	    cin>>x>>y;
+	    cout<<x*4 + y<<endl;
 	}
 
 }
-</pre>
-            </body>
-        </html>
