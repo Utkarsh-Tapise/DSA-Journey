@@ -1,20 +1,12 @@
-<html>
-            <head>
-                <meta name='robots' content='noindex, nofollow' />
-            </head>
-            <body>
-                <pre>#include &lt;bits/stdc++.h&gt;
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
 	int t, n , x;
-	cin&gt;&gt;t;
+	cin>>t;
 	while(t--){
-	    cin&gt;&gt;n&gt;&gt;x;
-	    cout&lt;&lt;ceil(n/6.0)*x&lt;&lt;endl;
+	    cin>>n>>x;
+	    cout<<ceil(n/6.0)*x<<endl;
 	}
 
 }
-</pre>
-            </body>
-        </html>
