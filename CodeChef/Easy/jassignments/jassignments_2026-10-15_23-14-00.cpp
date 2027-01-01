@@ -1,25 +1,17 @@
-<html>
-            <head>
-                <meta name='robots' content='noindex, nofollow' />
-            </head>
-            <body>
-                <pre>#include &lt;bits/stdc++.h&gt;
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
 	int t, x;
-	cin&gt;&gt;t;
+	cin>>t;
 	while(t--){
-	    cin&gt;&gt;x;
-	    if(10-x&gt;=3){
-	        cout&lt;&lt;&quot;Yes&quot;&lt;&lt;endl;
+	    cin>>x;
+	    if(10-x>=3){
+	        cout<<"Yes"<<endl;
 	    }
 	    else{
-	        cout&lt;&lt;&quot;No&quot;&lt;&lt;endl;
+	        cout<<"No"<<endl;
 	    }
 	}
 
 }
-</pre>
-            </body>
-        </html>
